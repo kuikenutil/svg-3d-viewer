@@ -1,6 +1,7 @@
 services:
   viewer:
     build: .
+    restart: unless-stopped
     ports:
       - "8000:80"
     volumes:
